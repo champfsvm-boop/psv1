@@ -1,0 +1,291 @@
+{
+  "header": {
+    "brand": "音频发烧友",
+    "login": "登录",
+    "register": "注册",
+    "profile": "查看个人中心",
+    "nav": {
+      "instruments": "乐器",
+      "audio": "音频设备"
+    }
+  },
+  "search": {
+    "placeholder": "搜索产品..."
+  },
+  "home": {
+    "heroTitle": "发现顶级音频设备",
+    "heroSubtitle": "从录音室品质的乐器到高保真音响设备，找到您创作和享受音乐所需的一切。",
+    "heroAction": "选购夏季特卖",
+    "featuredProducts": "精选产品",
+    "searchResultsFor": "“{{query}}”的搜索结果",
+    "noProductsFound": "未找到任何产品",
+    "noProductsHint": "请尝试调整您的搜索词以找到所需内容。"
+  },
+  "breadcrumbs": {
+    "home": "首页"
+  },
+  "product": {
+    "reviews": "({{count}} 条评论)",
+    "addToCart": "加入购物车",
+    "notFound": "未找到产品。",
+    "addedToCart": "“{{name}}” 已添加到购物车！",
+    "customerReviews": "客户评论",
+    "noReviews": "该产品暂无评论。"
+  },
+  "plp": {
+    "title": "分类：{{category}}",
+    "noProductsFound": "未找到商品",
+    "noProductsHint": "请尝试调整筛选条件以找到您想要的商品。",
+    "filters": {
+      "title": "筛选",
+      "priceRange": "价格范围",
+      "min": "最低价",
+      "max": "最高价",
+      "minPrice": "最低价格",
+      "maxPrice": "最高价格",
+      "rating": "评分",
+      "andUp": "及以上"
+    },
+    "sort": {
+      "label": "排序方式：",
+      "relevance": "相关性",
+      "priceAsc": "价格：从低到高",
+      "priceDesc": "价格：从高到低",
+      "ratingDesc": "评分最高",
+      "newest": "最新"
+    }
+  },
+  "campaign": {
+    "productsTitle": "特卖商品",
+    "notFound": "未找到活动页面。"
+  },
+  "cart": {
+    "title": "购物车",
+    "emptyTitle": "您的购物车是空的",
+    "emptyMessage": "看起来您还没有向购物车中添加任何商品。",
+    "continueShopping": "继续购物",
+    "summary": "订单摘要",
+    "subtotal": "商品小计",
+    "shipping": "运费",
+    "free": "免费",
+    "orderTotal": "订单总计",
+    "checkout": "去结算",
+    "remove": "移除",
+    "decreaseQuantity": "减少数量",
+    "increaseQuantity": "增加数量",
+    "viewCart": "查看购物车，共 {{count}} 件商品",
+    "priceEach": "每件 ${{price}}",
+    "quantityFor": "{{name}} 的数量",
+    "discountCodePlaceholder": "输入折扣码",
+    "applyButton": "应用",
+    "discountLabel": "折扣",
+    "invalidCodeError": "无效的折扣码。"
+  },
+  "wishlist": {
+    "title": "我的心愿单",
+    "add": "加入心愿单",
+    "remove": "从心愿单移除",
+    "viewWishlist": "查看您的心愿单，共 {{count}} 件商品",
+    "emptyTitle": "您的心愿单是空的",
+    "emptyMessage": "将您喜欢的商品保存在这里，以便日后轻松找到它们。"
+  },
+  "profile": {
+    "title": "个人中心",
+    "greeting": "您好, {{name}}!",
+    "error": "无法加载个人信息。",
+    "nav": {
+      "orderHistory": "订单历史",
+      "accountSettings": "账户设置",
+      "myWishlist": "我的心愿单",
+      "myReviews": "我的评价",
+      "addressManagement": "地址管理"
+    },
+    "orderHistoryTitle": "您的订单",
+    "noOrders": "您还没有下过任何订单。",
+    "orderCard": {
+      "orderId": "订单 #{{id}}",
+      "date": "下单于 {{date}}",
+      "total": "总计",
+      "statuses": {
+        "delivered": "已送达",
+        "processing": "处理中",
+        "cancelled": "已取消"
+      },
+      "itemsInOrder": "订单内商品",
+      "itemDetails": "{{quantity}} x ${{price}}"
+    },
+    "settingsTitle": "账户设置",
+    "editProfile": {
+      "title": "编辑个人资料",
+      "nameLabel": "全名",
+      "emailLabel": "电子邮箱地址",
+      "saveButton": "保存更改"
+    },
+    "changePassword": {
+      "title": "修改密码",
+      "currentPasswordLabel": "当前密码",
+      "newPasswordLabel": "新密码",
+      "updateButton": "更新密码"
+    },
+    "logoutButton": "退出登录",
+    "address": {
+      "title": "地址管理",
+      "addNew": "添加新地址",
+      "addTitle": "添加一个新地址",
+      "editTitle": "编辑地址",
+      "noAddresses": "您还没有保存任何地址。",
+      "default": "默认",
+      "edit": "编辑",
+      "delete": "删除",
+      "setDefault": "设为默认",
+      "deleteConfirm": "您确定要删除这个地址吗？",
+      "cancel": "取消",
+      "save": "保存地址"
+    },
+    "reviews": {
+      "title": "我的评价",
+      "noReviews": "您还没有发表任何评价。",
+      "viewProduct": "查看商品"
+    }
+  },
+  "login": {
+    "title": "登录您的账户",
+    "emailPlaceholder": "电子邮箱地址",
+    "passwordPlaceholder": "密码",
+    "forgotPassword": "忘记密码？",
+    "signIn": "登录",
+    "noAccount": "还没有账户？",
+    "signUpNow": "立即注册"
+  },
+  "register": {
+    "title": "创建新账户",
+    "namePlaceholder": "全名",
+    "emailPlaceholder": "电子邮箱地址",
+    "passwordPlaceholder": "密码",
+    "confirmPasswordPlaceholder": "确认密码",
+    "signUp": "注册",
+    "hasAccount": "已经有账户了？",
+    "signIn": "登录"
+  },
+  "checkout": {
+    "title": "感谢您的订单！",
+    "successMessage": "您的购买已成功。",
+    "successSubtext": "您很快就会收到一封确认电子邮件。",
+    "backToHome": "返回首页",
+    "flow": {
+      "title": "完成您的订单",
+      "steps": {
+        "shipping": "配送",
+        "payment": "支付",
+        "review": "审核"
+      },
+      "shipping": {
+        "title": "配送信息",
+        "fullName": "全名",
+        "email": "电子邮箱地址",
+        "address": "街道地址",
+        "city": "城市",
+        "postalCode": "邮政编码",
+        "selectAddress": "选择一个已保存的地址",
+        "newAddressTitle": "或者，输入一个新地址"
+      },
+      "payment": {
+        "title": "支付详情",
+        "cardNumber": "卡号",
+        "cardName": "持卡人姓名",
+        "expiryDate": "有效期 (MM/YY)",
+        "cvc": "CVC"
+      },
+      "review": {
+        "title": "审核您的订单",
+        "shippingTo": "配送至",
+        "paymentMethod": "支付方式",
+        "creditCard": "信用卡",
+        "orderSummary": "订单摘要",
+        "quantity": "数量: {{count}}"
+      },
+      "errors": {
+        "required": "此字段为必填项",
+        "email": "请输入有效的电子邮箱地址",
+        "cardNumber": "请输入有效的16位卡号",
+        "expiryDate": "请输入有效的有效期 (MM/YY)",
+        "cvc": "请输入有效的CVC"
+      },
+      "back": "返回",
+      "nextPayment": "继续支付",
+      "nextReview": "继续审核",
+      "placeOrder": "下单"
+    }
+  },
+  "footer": {
+    "copyright": "© {{year}} 音频发烧友。版权所有。",
+    "credits": "使用 React、TypeScript 和 Tailwind CSS 创建。",
+    "nav": {
+      "company": "公司",
+      "about": "关于我们",
+      "contact": "联系我们",
+      "help": "帮助",
+      "faq": "常见问题",
+      "returns": "退货政策",
+      "legal": "法律",
+      "privacy": "隐私政策",
+      "terms": "服务条款"
+    },
+    "newsletter": {
+      "title": "订阅我们的简报",
+      "subtitle": "获取有关新产品和即将到来的销售的最新更新。",
+      "placeholder": "输入您的邮箱",
+      "subscribe": "订阅"
+    }
+  },
+  "about": {
+    "title": "关于 AudioPhile",
+    "p1": "成立于2024年，AudioPhile 源于一个简单而强烈的热情：为音乐家、制作人和音频爱好者提供最顶级的设备和无与伦比的专业知识。我们相信，卓越的声音拥有激发灵感的力量，我们的使命是为您的创作之旅赋能，无论您是经验丰富的专业人士还是刚刚起步的新手。",
+    "p2": "我们的团队由经验丰富的音乐家和音频工程师组成，他们精心策划我们的产品系列。我们不只是销售产品；我们提供的是我们自己信赖并使用的工具。从手工制作的原声吉他到录音室级别的监听音箱，我们目录中的每一件商品都因其质量、性能和价值而被选中。",
+    "p3": "在 AudioPhile，我们不仅仅是一个零售商——我们是一个社区。我们致力于营造一个空间，让创作者可以找到灵感、分享知识，并发现他们将愿景变为现实所需的工具。感谢您成为我们故事的一部分。"
+  },
+  "contact": {
+    "title": "联系我们",
+    "subtitle": "我们很乐意听到您的声音！无论您对我们的产品有疑问，需要订单方面的帮助，还是只想聊聊设备，我们的团队随时准备为您服务。",
+    "addressTitle": "我们的商店",
+    "addressLine1": "旋律巷123号",
+    "addressLine2": "音乐城，CA 90210",
+    "emailTitle": "电子邮件",
+    "email": "support@audiophile.example.com",
+    "phoneTitle": "电话联系",
+    "phone": "(555) 123-4567",
+    "formTitle": "发送消息",
+    "nameLabel": "您的姓名",
+    "emailLabel": "您的邮箱",
+    "messageLabel": "您的消息",
+    "sendButton": "发送消息"
+  },
+  "faq": {
+    "title": "常见问题解答",
+    "q1": "你们的退货政策是什么？",
+    "a1": "我们对大多数商品提供30天退货政策。产品必须保持原始状态，并包含所有包装和配件。请访问我们的退货政策页面了解全部详情。",
+    "q2": "你们是否提供国际配送？",
+    "a2": "目前，我们仅在北美地区提供配送服务。我们正在努力将配送选项扩展到更多地区。",
+    "q3": "如何追踪我的订单？",
+    "a3": "您的订单发货后，您将收到一封包含追踪号码和承运商网站链接的电子邮件。您也可以在个人中心的“订单历史”部分找到您的追踪信息。",
+    "q4": "产品是新的还是二手的？",
+    "a4": "我们网站上销售的所有产品均为全新，并附带完整的制造商保修。",
+    "q5": "我可以获得关于选择哪种产品的建议吗？",
+    "a5": "当然可以！我们的专家团队很乐意提供帮助。请使用我们“联系我们”页面上的联系表格，我们的一位专家将回复您并提供个性化建议。"
+  },
+  "legal": {
+    "privacy": {
+      "title": "隐私政策",
+      "p1": "您的隐私对我们至关重要。本政策解释了我们向您收集哪些个人数据以及我们如何使用这些数据。我们收集数据是为了有效运营并为您提供最佳的产品体验。"
+    },
+    "terms": {
+      "title": "服务条款",
+      "p1": "访问或使用我们的网站，即表示您同意受这些条款的约束。请仔细阅读。这些条款管辖您对我们网站和服务的使用。"
+    },
+    "returns": {
+      "title": "退货政策",
+      "p1": "我们对大多数新商品提供30天退货政策。要符合退货资格，您的商品必须是未使用过的，且与您收到时的状况相同。它还必须在原始包装中。"
+    },
+    "notFound": "找不到所请求的法律文件。"
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Copy of E-Commerce Showcase",
+  "description": "A modern e-commerce storefront showcasing a homepage, product detail pages with simulated incremental loading, and login/registration forms. Built with React, TypeScript, and Tailwind CSS. This application uses HashRouter for navigation.",
+  "requestFramePermissions": []
+}
