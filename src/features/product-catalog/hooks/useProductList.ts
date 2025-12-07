@@ -1,13 +1,14 @@
 import { useState, useEffect, useCallback } from 'react';
-import { 
-  Product, 
-  ProductListState, 
-  SearchCriteria, 
-  PaginationOptions,
+import {
+  Product,
   ProductRepository,
-  ProductSearchResult,
-  ProductId
-} from '../types';
+  ProductId,
+  ProductListState,
+  SearchCriteria,
+  PaginationOptions,
+  ProductSearchResult
+} from '../types'; 
+
 
 // 默认分页选项
 const DEFAULT_PAGINATION: PaginationOptions = {

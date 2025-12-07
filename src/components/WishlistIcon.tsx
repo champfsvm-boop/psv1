@@ -2,7 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { HeartIcon } from '@heroicons/react/24/outline';
 import { useTranslation } from 'react-i18next';
-import { useWishlistStore } from '../store/wishlistStore';
+import { useWishlistStore } from '../infrastructure/storage/wishlistStore';
 
 const WishlistIcon: React.FC = () => {
   const { t } = useTranslation();

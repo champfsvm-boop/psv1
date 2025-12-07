@@ -1,14 +1,14 @@
 import React, { useState, useEffect } from 'react';
 import { useTranslation } from 'react-i18next';
 import { useNavigate } from 'react-router-dom';
-import { User, Order } from '../types';
-import { getOrders } from '../services/userService';
-import { useAuthStore } from '../store/authStore';
-import LoadingSpinner from '../components/LoadingSpinner';
-import OrderHistoryCard from '../components/OrderHistoryCard';
+import { User, Order } from '../../types';
+import { getOrders } from '../../services/userService';
+import { useAuthStore } from '../../infrastructure/storage/authStore';
+import LoadingSpinner from '../../components/LoadingSpinner';
+import OrderHistoryCard from '../../components/OrderHistoryCard';
 import { UserCircleIcon, HeartIcon, CreditCardIcon, BookOpenIcon, HomeIcon } from '@heroicons/react/24/outline';
-import AddressManagement from '../components/profile/AddressManagement';
-import MyReviews from '../components/profile/MyReviews';
+import AddressManagement from '../../components/profile/AddressManagement';
+import MyReviews from '../../components/profile/MyReviews';
 
 type ActiveTab = 'orders' | 'reviews' | 'addresses' | 'settings';
 

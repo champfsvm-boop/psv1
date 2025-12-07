@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { useTranslation } from 'react-i18next';
-import { useAddressStore } from '../../store/addressStore';
+import { useAddressStore } from '../../infrastructure/storage/addressStore';
 import { ShippingAddress } from '../../types';
 import AddressCard from './AddressCard';
 import AddressForm from './AddressForm';

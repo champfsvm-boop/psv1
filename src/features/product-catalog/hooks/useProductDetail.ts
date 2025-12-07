@@ -1,12 +1,12 @@
 import { useState, useEffect, useCallback } from 'react';
-import { 
-  Product, 
-  ProductDetailState, 
+import {
+  Product,
   ProductRepository,
-  ProductReview,
   ProductId,
+  ProductDetailState,
+  ProductViewed,
   ProductAddedToWishlist,
-  ProductViewed
+  ProductReview
 } from '../types';
 
 /**

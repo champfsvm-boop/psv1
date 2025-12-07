@@ -1,11 +1,11 @@
 import React, { useState, useEffect } from 'react';
 import { useParams } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
-import { getCampaignBySlug } from '../services/campaignService';
-import { getProductsByIds } from '../services/productService';
-import { Campaign, Product } from '../types';
-import LoadingSpinner from '../components/LoadingSpinner';
-import ProductCard from '../components/ProductCard';
+import { getCampaignBySlug } from '../../services/campaignService';
+import { getProductsByIds } from '../../services/productService';
+import { Campaign, Product } from '../../types';
+import LoadingSpinner from '../../components/LoadingSpinner';
+import ProductCard from '../../components/ProductCard';
 
 const CampaignPage: React.FC = () => {
   const { t } = useTranslation();

@@ -1,5 +1,5 @@
 import React from 'react';
-import { useWishlistStore } from '../store/wishlistStore';
+import { useWishlistStore } from '../infrastructure/storage/wishlistStore';
 import { HeartIcon as HeartIconSolid } from '@heroicons/react/24/solid';
 import { HeartIcon as HeartIconOutline } from '@heroicons/react/24/outline';
 import { useTranslation } from 'react-i18next';

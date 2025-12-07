@@ -1,9 +1,9 @@
 import React from 'react';
 import { useTranslation } from 'react-i18next';
-import { useCart } from '../context/CartContext';
-import EmptyCart from '../components/EmptyCart';
-import CartItemRow from '../components/CartItemRow';
-import CartSummary from '../components/CartSummary';
+import { useCart } from '../../context/CartContext';
+import EmptyCart from '../../components/EmptyCart';
+import CartItemRow from '../../components/CartItemRow';
+import CartSummary from '../../components/CartSummary';
 
 const CartPage: React.FC = () => {
   const { t } = useTranslation();

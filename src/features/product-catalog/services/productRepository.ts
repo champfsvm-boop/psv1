@@ -1,18 +1,19 @@
-import { 
-  Product, 
-  ProductRepository, 
-  Category, 
-  SearchCriteria, 
-  ProductSearchResult, 
-  PaginationOptions,
+import {
+  Product,
   ProductId,
   CategoryId,
+  Money,
+  Currency,
+  Rating,
+  TagType,
+  ProductRepository,
+  PaginationOptions,
+  SearchCriteria,
+  ProductSearchResult,
   createProductId,
-  createCategoryId,
   createMoney,
   createRating,
-  TagType,
-  Currency
+  createCategoryId
 } from '../types';
 
 // 临时模拟数据 - 在实际项目中应该从API获取
@@ -98,26 +99,7 @@ const mockProducts: Product[] = [
   }
 ];
 
-const mockCategories: Category[] = [
-  {
-    id: createCategoryId('cat-001'),
-    name: '音频设备',
-    slug: 'audio',
-    description: '耳机、音箱等音频产品',
-    level: 1,
-    isActive: true,
-    imageUrl: '/images/categories/audio.jpg'
-  },
-  {
-    id: createCategoryId('cat-002'),
-    name: '智能穿戴',
-    slug: 'wearables',
-    description: '智能手表、手环等穿戴设备',
-    level: 1,
-    isActive: true,
-    imageUrl: '/images/categories/wearables.jpg'
-  }
-];
+
 
 /**
  * 商品仓储实现

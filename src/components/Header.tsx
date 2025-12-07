@@ -5,7 +5,7 @@ import Search from './Search';
 import LanguageSwitcher from './LanguageSwitcher';
 import CartIcon from './CartIcon';
 import ProfileIcon from './ProfileIcon';
-import { useAuthStore } from '../store/authStore';
+import { useAuthStore } from '../infrastructure/storage/authStore';
 import WishlistIcon from './WishlistIcon';
 
 

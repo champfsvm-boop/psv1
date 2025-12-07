@@ -1,5 +1,8 @@
 import React, { useState, useEffect } from 'react';
-import { ProductImage, ProductImageGalleryProps } from '../types';
+import {
+  Product,
+  ProductImageGalleryProps
+} from '../types';
 
 /**
  * 商品图片画廊组件

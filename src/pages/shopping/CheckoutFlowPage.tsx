@@ -1,12 +1,12 @@
 import React, { useState, useEffect } from 'react';
 import { useTranslation } from 'react-i18next';
 import { useNavigate } from 'react-router-dom';
-import { useAuthStore } from '../store/authStore';
-import { useCart } from '../context/CartContext';
-import CheckoutStepper from '../components/checkout/CheckoutStepper';
-import ShippingForm from '../components/checkout/ShippingForm';
-import PaymentForm from '../components/checkout/PaymentForm';
-import OrderReviewStep from '../components/checkout/OrderReviewStep';
+import { useAuthStore } from '../../infrastructure/storage/authStore';
+import { useCart } from '../../context/CartContext';
+import CheckoutStepper from '../../components/checkout/CheckoutStepper';
+import ShippingForm from '../../components/checkout/ShippingForm';
+import PaymentForm from '../../components/checkout/PaymentForm';
+import OrderReviewStep from '../../components/checkout/OrderReviewStep';
 
 type CheckoutStep = 'shipping' | 'payment' | 'review';
 

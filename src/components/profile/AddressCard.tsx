@@ -1,7 +1,7 @@
 import React from 'react';
 import { useTranslation } from 'react-i18next';
 import { ShippingAddress } from '../../types';
-import { useAddressStore } from '../../store/addressStore';
+import { useAddressStore } from '../../infrastructure/storage/addressStore';
 
 interface AddressCardProps {
   address: ShippingAddress;

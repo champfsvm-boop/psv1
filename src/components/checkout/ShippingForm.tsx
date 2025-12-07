@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { useForm } from 'react-hook-form';
 import { useTranslation } from 'react-i18next';
-import { useAddressStore } from '../../store/addressStore';
+import { useAddressStore } from '../../infrastructure/storage/addressStore';
 import { ShippingAddress } from '../../types';
 import AddressForm from '../profile/AddressForm';
 import { PlusIcon } from '@heroicons/react/24/solid';

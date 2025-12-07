@@ -1,13 +1,13 @@
 import React, { useState, useEffect } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Link } from 'react-router-dom';
-import { useWishlistStore } from '../store/wishlistStore';
-import { getProductsByIds } from '../services/productService';
-import { Product } from '../types';
-import ProductCard from '../components/ProductCard';
-import LoadingSpinner from '../components/LoadingSpinner';
+import { useWishlistStore } from '../../infrastructure/storage/wishlistStore';
+import { getProductsByIds } from '../../services/productService';
+import { Product } from '../../types';
+import ProductCard from '../../components/ProductCard';
+import LoadingSpinner from '../../components/LoadingSpinner';
 import { HeartIcon } from '@heroicons/react/24/outline';
-import Breadcrumbs from '../components/Breadcrumbs';
+import Breadcrumbs from '../../components/Breadcrumbs';
 
 const WishlistPage: React.FC = () => {
   const { t } = useTranslation();

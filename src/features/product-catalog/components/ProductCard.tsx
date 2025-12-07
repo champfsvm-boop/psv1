@@ -1,5 +1,9 @@
 import React from 'react';
-import { Product, ProductCardProps, TagType } from '../types';
+import {
+  Product,
+  ProductCardProps,
+  TagType
+} from '../types';
 
 /**
  * 商品卡片组件
