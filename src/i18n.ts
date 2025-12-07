@@ -9,15 +9,20 @@ i18next
   .use(initReactI18next)
   .init({
     fallbackLng: 'en',
+    debug: process.env.NODE_ENV === 'development',
     interpolation: {
       escapeValue: false, // React already does escaping
     },
     backend: {
       loadPath: '/locales/{{lng}}.json',
+      addPath: '/locales/{{lng}}.json',
     },
     detection: {
       order: ['queryString', 'cookie', 'localStorage', 'sessionStorage', 'navigator', 'htmlTag'],
-      caches: ['cookie'],
+      caches: ['cookie', 'localStorage'],
+    },
+    react: {
+      useSuspense: false,
     },
   });
 
